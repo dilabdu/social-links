@@ -1,0 +1,130 @@
+@import "./normalize.css";
+@import "./fonts.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*:focus {
+  outline: 2px solid red;
+  outline-offset: 3px;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  height: 100%;
+  flex-grow: 1;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.card {
+  margin: auto;
+  width: 384px;
+  height: 611px;
+  border-radius: 12px;
+  padding: 40px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1f1f1f;
+}
+.card__image {
+  border-radius: 999px;
+  text-align: center;
+}
+
+.card__author {
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: 0px;
+  color: #ffffff;
+}
+.card__location {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: #c4f82a;
+}
+
+.card__description {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.card__items {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card__item {
+  margin-bottom: 16px;
+   border-radius: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+
+.card__items:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.card__item__link {
+  padding: 12px;
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-align: center;
+  gap: 8px;
+  border-radius: 8px;
+  background-color: #333333;
+  height: 45px;
+  width: 304px;
+}
+
+.card__item__link:hover {
+  color: #333333;
+  background-color: #c4f82a;
+ 
+}
+
+.card__item:active {
+  transform: scale(1.04);
+  opacity: 0.6;
+}
